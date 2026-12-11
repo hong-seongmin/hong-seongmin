@@ -1,16 +1,16 @@
-## Hi there 👋
+# 홍성민
 
-<!--
-**hong-seongmin/hong-seongmin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI와 개발을 중심으로 사이드 프로젝트를 만들고 커뮤니티에서 경험을 나눕니다.
 
-Here are some ideas to get you started:
+## 주요 활동
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **솔론봇** — 카카오톡 단톡방 링크 요약 봇 운영 (2024~)
+- **TrenDev** — 오픈소스 AI 트렌드 사이트 및 월간·주간 뉴스레터 운영 (2024~)
+
+## 주요 발표
+
+- **2026 · NerdCon** ("큰돌의 터전" 주최) — 「가설을 세우면 실패도 데이터가 된다」
+- **2026 · 오산 개발자 모임** — 「유저 워크플로우 안에 있는 사이드 프로젝트, 어렵다 어려워」
+- **2026 · Data/AI Junior 고민토론방** — 「대용어 해소(Coreference Resolution)」
+- **2025 · GPTers** — 솔론봇 본강 (카톡봇 제작 실습)
+- **2025 · Data/AI Junior 고민토론방** — 솔론봇 개발썰: 충돌하는 피드백들
